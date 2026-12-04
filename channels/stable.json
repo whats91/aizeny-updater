@@ -3,22 +3,22 @@
   "productId": "aizeny",
   "channel": "stable",
   "architecture": "win-x64",
-  "sequence": 202612030605,
-  "version": "0.0.45",
-  "publishedUtc": "2026-12-03T06:06:35Z",
-  "expiresUtc": "2027-12-03T06:06:35Z",
+  "sequence": 202612040348,
+  "version": "0.0.46",
+  "publishedUtc": "2026-12-04T03:49:26Z",
+  "expiresUtc": "2027-12-04T03:49:26Z",
   "minimumSupportedVersion": "0.0.1",
   "full": {
-    "assetName": "AIZeny-0.0.45-win-x64-full.zip",
-    "bytes": 407960570,
-    "sha256": "502cc3aaed68092ba498d4c2520203da0028bae5c7e70c4f6312622f2cc52b82"
+    "assetName": "AIZeny-0.0.46-win-x64-full.zip",
+    "bytes": 408001427,
+    "sha256": "379b32bd7a176912330e7b2f45115bd1655c00dffcfcfbc3d7aa39d1ac1ff657"
   },
   "delta": {
-    "baseVersion": "0.0.44",
-    "assetName": "AIZeny-0.0.44-to-0.0.45-win-x64-delta.zip",
-    "bytes": 77690661,
-    "sha256": "6bd33f023a4f3041f19c871a53212fd48160b2cff87289f2baf05eb588f9dd13"
+    "baseVersion": "0.0.45",
+    "assetName": "AIZeny-0.0.45-to-0.0.46-win-x64-delta.zip",
+    "bytes": 77859490,
+    "sha256": "b4d610b7133cf4fbf10aeae2b4f1a32961329071da1dcf6e5a313616991e1bd9"
   },
-  "releaseNotesUrl": "https://github.com/whats91/aizeny-updater/releases/tag/v0.0.45",
+  "releaseNotesUrl": "https://github.com/whats91/aizeny-updater/releases/tag/v0.0.46",
   "keyId": "aizeny-update-2026-09"
 }
