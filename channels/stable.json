@@ -3,22 +3,17 @@
   "productId": "aizeny",
   "channel": "stable",
   "architecture": "win-x64",
-  "sequence": 202612081229,
-  "version": "0.0.52",
-  "publishedUtc": "2026-12-08T12:30:48Z",
-  "expiresUtc": "2027-12-08T12:30:48Z",
+  "sequence": 202612140841,
+  "version": "0.0.54",
+  "publishedUtc": "2026-12-14T08:43:40Z",
+  "expiresUtc": "2027-12-14T08:43:40Z",
   "minimumSupportedVersion": "0.0.1",
   "full": {
-    "assetName": "AIZeny-0.0.52-win-x64-full.zip",
-    "bytes": 408100345,
-    "sha256": "1547f13ef8706ec0bae7aae4828c5b4ba9952a716da5f6e6b0802da5bd502fb4"
+    "assetName": "AIZeny-0.0.54-win-x64-full.zip",
+    "bytes": 408634119,
+    "sha256": "be53b08fa9c30d9d98def7dadc7db48e46f44b74b322ccae50e55b52963c3bc5"
   },
-  "delta": {
-    "baseVersion": "0.0.50",
-    "assetName": "AIZeny-0.0.50-to-0.0.52-win-x64-delta.zip",
-    "bytes": 77928889,
-    "sha256": "d29a6eb98a5b2102fc59cf7053cceddf120d5d263fe5d97abdf1d06750c47a70"
-  },
-  "releaseNotesUrl": "https://github.com/whats91/aizeny-updater/releases/tag/v0.0.52",
+  "delta": null,
+  "releaseNotesUrl": "https://github.com/whats91/aizeny-updater/releases/tag/v0.0.54",
   "keyId": "aizeny-update-2026-09"
 }
