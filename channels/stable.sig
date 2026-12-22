@@ -2,6 +2,6 @@
   "schemaVersion": 1,
   "keyId": "aizeny-update-2026-09",
   "algorithm": "ecdsa-p256-sha256-der",
-  "manifestSha256": "00536b2bd02bf1ec13d3a9554868a450aa91e6653a422ca983e8571edcf88729",
-  "signature": "MEYCIQDJQErWAmeBHzKlJGAWbEVUpI/vX\u002BAla4cr/yqZ0IDSnQIhAIKgr9rGUap045lwTEPJ2RAXa10vsF/6ec0Zu25/W92x"
+  "manifestSha256": "bc0573a085bd6d864dd140e7d07b4dd667d9ff7785f4057f606b52c44cf8d90c",
+  "signature": "MEUCIQCrI\u002BCw3Y7m1x0iqAPH3/GkuiLw8W4YayflBVfYyZwdeQIgUQsma3NHVbHG\u002BE3LT\u002B9Qgmms6izfeXNIkJ\u002BkW4pOoI4="
 }
