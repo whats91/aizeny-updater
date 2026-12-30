@@ -3,17 +3,17 @@
   "productId": "aizeny",
   "channel": "stable",
   "architecture": "win-x64",
-  "sequence": 202612290316,
-  "version": "0.0.88",
-  "publishedUtc": "2026-12-29T03:17:22Z",
-  "expiresUtc": "2027-12-29T03:17:22Z",
+  "sequence": 202612300708,
+  "version": "0.0.90",
+  "publishedUtc": "2026-12-30T07:08:49Z",
+  "expiresUtc": "2027-12-30T07:08:49Z",
   "minimumSupportedVersion": "0.0.1",
   "full": {
-    "assetName": "AIZeny-0.0.88-win-x64-full.zip",
-    "bytes": 418055310,
-    "sha256": "65685d9845dc6c2d60add2697ad68c46603976ba35750ae614fa84cfea03d841"
+    "assetName": "AIZeny-0.0.90-win-x64-full.zip",
+    "bytes": 418833592,
+    "sha256": "c4f61f63948dcb627161efa467df92e184b6a18f1cdfa454a058a9944477ce54"
   },
   "delta": null,
-  "releaseNotesUrl": "https://github.com/whats91/aizeny-updater/releases/tag/v0.0.88",
+  "releaseNotesUrl": "https://github.com/whats91/aizeny-updater/releases/tag/v0.0.90",
   "keyId": "aizeny-update-2026-09"
 }
